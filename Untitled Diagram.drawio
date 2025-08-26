@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36" version="28.1.1">
+  <diagram name="Page-1" id="N2Yg6S4XJEITP0QjkDmq">
+    <mxGraphModel dx="786" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Eza_amMiI9ZRpbRTITzh-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="Eza_amMiI9ZRpbRTITzh-1" target="Eza_amMiI9ZRpbRTITzh-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eza_amMiI9ZRpbRTITzh-1" value="Start h" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;" parent="1" vertex="1">
+          <mxGeometry x="410" y="50" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Eza_amMiI9ZRpbRTITzh-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="Eza_amMiI9ZRpbRTITzh-3" target="Eza_amMiI9ZRpbRTITzh-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Eza_amMiI9ZRpbRTITzh-3" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;write an int statement for the first number&amp;nbsp;&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="392.5" y="120" width="185" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Eza_amMiI9ZRpbRTITzh-7" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;write an int statement for the Second&amp;nbsp; number&amp;nbsp;&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="392.5" y="250" width="185" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
